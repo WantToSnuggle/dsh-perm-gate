@@ -7,8 +7,8 @@
   "baseVersion": "5.10.6",
   "rcSuffix": "-rc.1",
   "from": "5.10.7",
-  "to": "5.10.83",
-  "totalSlices": 77,
+  "to": "5.10.86",
+  "totalSlices": 78,
   "versionFiles": [
     "package.json",
     "dsh.plugin.json",
@@ -947,6 +947,19 @@
         "rc": true,
         "release": true
       }
+    },
+    {
+      "index": 78,
+      "src": "src/external-yolo.ts",
+      "mirror": "bdd/external-yolo.feature",
+      "version": "5.10.86",
+      "rcVersion": "5.10.86-rc.1",
+      "type": "C",
+      "published": {
+        "rc": false,
+        "release": false
+      },
+      "staged": false
     }
   ]
 }

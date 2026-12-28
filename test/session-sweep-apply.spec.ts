@@ -26,6 +26,9 @@ function mockCtx(): { ctx: never; dispose: () => void } {
     on(_name: string, _listener: (...args: never[]) => unknown): void {
       // host event bus absent — pre-execute hooks are not under test here
     },
+    provide(_name: string, _value: unknown): void {
+      // no cordis registry here — the external YOLO service is not under test here
+    },
   }
   return { ctx: ctx as never, dispose: () => disposers.forEach((d) => d()) }
 }
