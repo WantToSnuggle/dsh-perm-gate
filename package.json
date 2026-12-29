@@ -1,6 +1,6 @@
 {
   "name": "dsh-perm-gate",
-  "version": "5.10.86-rc.2",
+  "version": "5.10.86+snuggle.1",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
     "tag": "latest"
