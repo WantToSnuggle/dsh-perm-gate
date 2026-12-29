@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.10.86-rc.2 (2026-12-29)
+
+**DSH 0.4 宿主支持 + External YOLO 裁决（rc 预发布，仅 GitHub Release，不发 npm）**
+
+- `scripts/hosts.mjs` 增加 DSH `0.4.0-rc.1` 宿主，README 各语 host 行由 `supportedHosts` 真源派生；`engines.dsh` 与 `@deepseek-ai/dsh-*` peer 上界保持 `<0.5.0-0`。
+- 新增 `ExternalYoloAdjudicator` 服务（`src/external-yolo.ts`）：ACP agent 可在 YOLO 档接受外部裁决；`src/index.ts` 注册服务，新增 `test/external-yolo.spec.ts` 与 `bdd/external-yolo.feature` 镜像。
+- 验证：门禁 `typecheck` / `lint` / `test` / `build` 通过；本版本只发布到 WantToSnuggle/dsh-perm-gate 的 GitHub Release（prerelease），不发布 npm。
+
 ## 5.10.86 (2026-12-27)
 
 **正式版**：与 `5.10.86-rc.1` 同构建转正（代码一致，经 rc 通道验证）。
